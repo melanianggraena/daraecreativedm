@@ -7,7 +7,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   // PENTING: Menggunakan domain asli
-  metadataBase: new URL('https://daraectc.com'), 
+  metadataBase: new URL('https://daraecreativedm.vercel.app'), 
   
   title: {
     default: 'Darae Creative | Jasa IT & Digital Creative',
@@ -20,6 +20,11 @@ export const metadata: Metadata = {
     icon: '/icon.svg',
     shortcut: '/icon.png',
     apple: '/icon.png',
+  },
+
+  // menambahkan GSC
+  verification: {
+    google: "15BqmRaH14FPpArn-2vgTrMFMxFgLvQ0ooeW12kwLVI",
   }
 };
 
