@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://daraectc.com' // Ganti dengan domain asli Anda
+  const baseUrl = 'https://daraecreativedm.vercel.app' // Ganti dengan domain asli Anda
 
   return [
     {
