@@ -50,7 +50,7 @@ const organizationSchema = {
     availableLanguage: "Indonesian",
   },
   // Opsional: tambahkan link medsos aktif di sini
-  // sameAs: ["https://www.instagram.com/...", "https://www.tiktok.com/@..."],
+  sameAs: ["https://www.tiktok.com/@darae.ctc?_r=1&_t=ZS-9CKbSmZyaZw"],
 };
 
 export default function RootLayout({
