@@ -27,7 +27,14 @@ export default function About() {
                                 {techStackData.map((tech, index) => (
                                     <div key={`list-1-${index}`} className="mx-8 w-24 flex justify-center items-center cursor-pointer pointer-events-auto opacity-60 hover:opacity-100 transition-opacity duration-300">
                                         <div className="relative w-10 h-10">
-                                            <Image src={tech.icon} alt={tech.name} fill className={`object-contain ${tech.invert ? 'dark:invert dark:brightness-0 dark:invert-[1]' : ''}`} />
+                                            <Image
+                                                src={tech.icon}
+                                                alt={tech.name}
+                                                fill
+                                                sizes="40px"
+                                                unoptimized
+                                                className={`object-contain ${tech.invert ? 'dark:invert dark:brightness-0 dark:invert-[1]' : ''}`}
+                                            />
                                         </div>
                                     </div>
                                 ))}
@@ -36,7 +43,14 @@ export default function About() {
                                 {techStackData.map((tech, index) => (
                                     <div key={`list-2-${index}`} className="mx-8 w-24 flex justify-center items-center cursor-pointer pointer-events-auto opacity-60 hover:opacity-100 transition-opacity duration-300">
                                         <div className="relative w-10 h-10">
-                                            <Image src={tech.icon} alt={tech.name} fill className={`object-contain ${tech.invert ? 'dark:invert dark:brightness-0 dark:invert-[1]' : ''}`} />
+                                            <Image
+                                                src={tech.icon}
+                                                alt=""
+                                                fill
+                                                sizes="40px"
+                                                unoptimized
+                                                className={`object-contain ${tech.invert ? 'dark:invert dark:brightness-0 dark:invert-[1]' : ''}`}
+                                            />
                                         </div>
                                     </div>
                                 ))}
@@ -82,9 +96,9 @@ export default function About() {
                                     {feature.icon}
                                 </div>
                                 
-                                <h4 className="text-xl font-bold text-darae-charcoal dark:text-white mb-3 group-hover:text-darae-accent transition-colors">
+                                <h3 className="text-xl font-bold text-darae-charcoal dark:text-white mb-3 group-hover:text-darae-accent transition-colors">
                                     {feature.title}
-                                </h4>
+                                </h3>
                                 <p className="text-sm text-gray-500 dark:text-gray-400 leading-relaxed">
                                     {feature.desc}
                                 </p>
