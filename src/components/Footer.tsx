@@ -15,7 +15,7 @@ export default function Footer() {
         </div>
 
         <div className="max-w-6xl mx-auto flex flex-col justify-between min-h-[50vh]">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-24">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-16">
 
             <ScrollReveal direction="up" delay={0.1} fullWidth>
                 <div className="space-y-8">
@@ -65,6 +65,34 @@ export default function Footer() {
                 </div>
             </ScrollReveal>
             </div>
+
+            {/* Newsletter Brevo Form */}
+            <ScrollReveal direction="up" delay={0.2} fullWidth>
+                <div id="newsletter" className="mb-16 pt-12 border-t border-gray-200 dark:border-white/10 flex flex-col items-center">
+                    <h4 className="font-bold uppercase tracking-widest text-xs text-darae-charcoal/50 dark:text-gray-500 mb-2">
+                        Newsletter
+                    </h4>
+                    <p className="text-center text-darae-charcoal/70 dark:text-gray-400 mb-6 max-w-md font-light">
+                        Dapatkan insight seputar pengembangan web, branding, dan penawaran khusus dari Darae Creative.
+                    </p>
+                    <div className="w-full max-w-[540px] rounded-2xl overflow-hidden bg-white shadow-sm border border-gray-200 dark:border-white/10">
+                        <iframe
+                            title="Form Newsletter Darae Creative"
+                            width="540"
+                            height="520"
+                            src="https://87421c52.sibforms.com/v2/serve/MUIFACNQepreyVu4_-5kZnrYzejQhuhPaZFlgCs-d_MhXhq9iOUIgXeVTpNgU8NDKxrZbQzSAOZHB5HD-2kId7uvEVGxqiqM3H3OFiJ2kNxUujN_yYDrZWEC8kS0f4HYnxtcetI3nFcHSORMczCYuchF35Wu5zGZh-PgtHmJuwZ0vFoCS7z8l9kbmy_jyJaawOJehs3EY5Of5FoSWA=="
+                            allowFullScreen
+                            style={{
+                                display: "block",
+                                marginLeft: "auto",
+                                marginRight: "auto",
+                                maxWidth: "100%",
+                                border: "none",
+                            }}
+                        />
+                    </div>
+                </div>
+            </ScrollReveal>
 
             <div className="pt-8 border-t border-gray-200 dark:border-white/10 flex flex-col md:flex-row justify-between items-center gap-6 text-sm text-darae-charcoal/60 dark:text-gray-500 font-medium">
                 
