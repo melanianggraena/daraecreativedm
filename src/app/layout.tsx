@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import { Providers } from "./providers";
 
 const inter = Inter({ subsets: ["latin"] });
+
+//GA4
+const GA_ID = "G-8D17Z5HEZ3"; 
 
 export const metadata: Metadata = {
   // PENTING: Menggunakan domain asli
@@ -49,7 +53,7 @@ const organizationSchema = {
     contactType: "customer service",
     availableLanguage: "Indonesian",
   },
-  // Opsional: tambahkan link medsos aktif di sini
+  //link medsos aktif
   sameAs: ["https://www.tiktok.com/@darae.ctc?_r=1&_t=ZS-9CKbSmZyaZw"],
 };
 
@@ -69,6 +73,20 @@ export default function RootLayout({
         />
       </head>
       <body className={inter.className}>
+        {/* Google Analytics 4 (gtag.js) - otomatis disuntikkan ke <head> oleh Next.js */}
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
+          strategy="beforeInteractive"
+        />
+        <Script id="google-analytics" strategy="beforeInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', '${GA_ID}');
+          `}
+        </Script>
+
         <Providers>
           {/* Perhatikan: Di sini TIDAK ADA Navbar, Footer, atau Salju.
               Layout ini "netral". Halaman User akan dapat hiasan dari (public)/layout.tsx
